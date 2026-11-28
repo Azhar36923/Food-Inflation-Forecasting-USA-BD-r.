@@ -1,0 +1,7 @@
+"Country","Series","ADF_Statistic","P_Value","Interpretation"
+"United States","Original",-4.71188247088627,0.01,"Stationary"
+"Bangladesh","Original",-4.11533343889131,0.01,"Stationary"
+"United States","First Difference",-4.90432133450833,0.01,"Stationary"
+"Bangladesh","First Difference",-5.90283231228997,0.01,"Stationary"
+"United States","Seasonal Difference",-6.21044101111518,0.01,"Stationary"
+"Bangladesh","Seasonal Difference",-5.63813132411472,0.01,"Stationary"

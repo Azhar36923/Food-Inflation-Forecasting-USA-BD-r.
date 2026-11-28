@@ -1,0 +1,5 @@
+"Country","Model","Ljung_Box_Statistic","P_Value","Interpretation"
+"United States","ETS",83.0930233953563,1.94168718881116e-08,"Residual autocorrelation remains"
+"Bangladesh","ETS",63.2311792973953,2.20391524222707e-05,"Residual autocorrelation remains"
+"United States","ARIMA/SARIMA",19.9769650583253,0.698085344664364,"Residuals resemble white noise"
+"Bangladesh","ARIMA/SARIMA",28.9568697336659,0.221758298399212,"Residuals resemble white noise"

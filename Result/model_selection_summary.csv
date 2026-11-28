@@ -1,0 +1,3 @@
+"Country","Best_Model","Reason"
+"Bangladesh","NAIVE","Lowest validation RMSE and strong diagnostics"
+"United States","ARIMA","Lowest validation RMSE under high volatility"
